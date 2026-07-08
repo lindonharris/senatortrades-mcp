@@ -1,0 +1,14 @@
+{
+  "name": "@firmhound/senatortrades-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Firmhound Senator Trades - congressional stock trading disclosures and analysis",
+  "type": "module",
+  "bin": {
+    "senatortrades-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "license": "MIT"
+}
